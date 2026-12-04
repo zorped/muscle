@@ -1,0 +1,16 @@
+# Large source / vendor / experimental lab assets
+lab-src/
+vendor/
+public/lab/
+
+# Personal runtime state & logs
+data/
+
+# Test dependencies & generated screenshots
+tests/node_modules/
+tests/screenshots/
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store

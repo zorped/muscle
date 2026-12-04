@@ -1,0 +1,246 @@
+[
+ {
+  "id": "chest",
+  "name": "Chest",
+  "anatomical": "Pectoralis major",
+  "region": "chest",
+  "split": "push",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the chest do.",
+  "tip": "Fixture tip for chest."
+ },
+ {
+  "id": "front-delts",
+  "name": "Front delts",
+  "anatomical": "Anterior deltoid",
+  "region": "shoulders",
+  "split": "push",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the front delts do.",
+  "tip": "Fixture tip for front delts."
+ },
+ {
+  "id": "side-delts",
+  "name": "Side delts",
+  "anatomical": "Lateral deltoid",
+  "region": "shoulders",
+  "split": "push",
+  "view": [
+   "front",
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the side delts do.",
+  "tip": "Fixture tip for side delts."
+ },
+ {
+  "id": "rear-delts",
+  "name": "Rear delts",
+  "anatomical": "Posterior deltoid",
+  "region": "shoulders",
+  "split": "pull",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the rear delts do.",
+  "tip": "Fixture tip for rear delts."
+ },
+ {
+  "id": "traps",
+  "name": "Traps",
+  "anatomical": "Trapezius (upper)",
+  "region": "back",
+  "split": "pull",
+  "view": [
+   "front",
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the traps do.",
+  "tip": "Fixture tip for traps."
+ },
+ {
+  "id": "lats",
+  "name": "Lats",
+  "anatomical": "Latissimus dorsi",
+  "region": "back",
+  "split": "pull",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the lats do.",
+  "tip": "Fixture tip for lats."
+ },
+ {
+  "id": "mid-back",
+  "name": "Mid back",
+  "anatomical": "Rhomboids & mid traps",
+  "region": "back",
+  "split": "pull",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the mid back do.",
+  "tip": "Fixture tip for mid back."
+ },
+ {
+  "id": "lower-back",
+  "name": "Lower back",
+  "anatomical": "Erector spinae",
+  "region": "back",
+  "split": "pull",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the lower back do.",
+  "tip": "Fixture tip for lower back."
+ },
+ {
+  "id": "biceps",
+  "name": "Biceps",
+  "anatomical": "Biceps brachii",
+  "region": "arms",
+  "split": "pull",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the biceps do.",
+  "tip": "Fixture tip for biceps."
+ },
+ {
+  "id": "triceps",
+  "name": "Triceps",
+  "anatomical": "Triceps brachii",
+  "region": "arms",
+  "split": "push",
+  "view": [
+   "front",
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the triceps do.",
+  "tip": "Fixture tip for triceps."
+ },
+ {
+  "id": "forearms",
+  "name": "Forearms",
+  "anatomical": "Wrist flexors & extensors",
+  "region": "arms",
+  "split": "pull",
+  "view": [
+   "front",
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the forearms do.",
+  "tip": "Fixture tip for forearms."
+ },
+ {
+  "id": "abs",
+  "name": "Abs",
+  "anatomical": "Rectus abdominis",
+  "region": "core",
+  "split": "core",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the abs do.",
+  "tip": "Fixture tip for abs."
+ },
+ {
+  "id": "obliques",
+  "name": "Obliques",
+  "anatomical": "External & internal obliques",
+  "region": "core",
+  "split": "core",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the obliques do.",
+  "tip": "Fixture tip for obliques."
+ },
+ {
+  "id": "glutes",
+  "name": "Glutes",
+  "anatomical": "Gluteus maximus",
+  "region": "legs",
+  "split": "legs",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the glutes do.",
+  "tip": "Fixture tip for glutes."
+ },
+ {
+  "id": "quads",
+  "name": "Quads",
+  "anatomical": "Quadriceps femoris",
+  "region": "legs",
+  "split": "legs",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the quads do.",
+  "tip": "Fixture tip for quads."
+ },
+ {
+  "id": "hamstrings",
+  "name": "Hamstrings",
+  "anatomical": "Biceps femoris, semitendinosus",
+  "region": "legs",
+  "split": "legs",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the hamstrings do.",
+  "tip": "Fixture tip for hamstrings."
+ },
+ {
+  "id": "adductors",
+  "name": "Adductors",
+  "anatomical": "Adductor group",
+  "region": "legs",
+  "split": "legs",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the adductors do.",
+  "tip": "Fixture tip for adductors."
+ },
+ {
+  "id": "abductors",
+  "name": "Abductors",
+  "anatomical": "Gluteus medius & TFL",
+  "region": "legs",
+  "split": "legs",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the abductors do.",
+  "tip": "Fixture tip for abductors."
+ },
+ {
+  "id": "calves",
+  "name": "Calves",
+  "anatomical": "Gastrocnemius & soleus",
+  "region": "legs",
+  "split": "legs",
+  "view": [
+   "back"
+  ],
+  "blurb": "Fixture blurb: what the calves do.",
+  "tip": "Fixture tip for calves."
+ },
+ {
+  "id": "neck",
+  "name": "Neck",
+  "anatomical": "Sternocleidomastoid & splenius",
+  "region": "core",
+  "split": "core",
+  "view": [
+   "front"
+  ],
+  "blurb": "Fixture blurb: what the neck do.",
+  "tip": "Fixture tip for neck."
+ }
+]

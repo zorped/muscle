@@ -1,0 +1,1598 @@
+{
+ "Barbell_Bench_Press_-_Medium_Grip": {
+  "videoId": "gMgvBspQ9lk",
+  "title": "Medium Grip Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Incline_Bench_Press_-_Medium_Grip": {
+  "videoId": "lJ2o89kcnxY",
+  "title": "Incline Medium Grip Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Bench_Press": {
+  "videoId": "YQ2s_Y7g5Qk",
+  "title": "Flat Dumbbell Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Incline_Dumbbell_Press": {
+  "videoId": "5CECBjd7HLQ",
+  "title": "Incline Dumbbell Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Crossover": {
+  "videoId": "aoP0s_MjN-g",
+  "title": "Cable Crossover - Chest Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Butterfly": {
+  "videoId": "O-OBCfyh9Fw",
+  "title": "Pec Deck Flye",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dips_-_Chest_Version": {
+  "videoId": "4la6BkUBLgo",
+  "title": "Dips   Chest Version - Chest Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Pushups": {
+  "videoId": "mm6_WcoCVTA",
+  "title": "Pushup",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Decline_Barbell_Bench_Press": {
+  "videoId": "Qr9dglKXQyQ",
+  "title": "Decline Barbell Bench Press - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Decline_Dumbbell_Bench_Press": {
+  "videoId": "Pf1nDoqx_1A",
+  "title": "Decline Dumbbell Bench Press  - Chest Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Bench_Press_with_Neutral_Grip": {
+  "videoId": "YQ2s_Y7g5Qk",
+  "title": "Flat Dumbbell Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Incline_Dumbbell_Bench_With_Palms_Facing_In": {
+  "videoId": "5CECBjd7HLQ",
+  "title": "Incline Dumbbell Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Machine_Bench_Press": {
+  "videoId": "NwzUje3z0qY",
+  "title": "Machine Chest Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Leverage_Chest_Press": {
+  "videoId": "NwzUje3z0qY",
+  "title": "Machine Chest Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leverage_Incline_Chest_Press": {
+  "videoId": "TrTSvn5-MTk",
+  "title": "Incline Machine Chest Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Bench_Press": {
+  "videoId": "O5viuEPDXKY",
+  "title": "Smith Machine Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Incline_Bench_Press": {
+  "videoId": "8urE8Z8AMQ4",
+  "title": "Smith Machine Incline Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Chest_Press": {
+  "videoId": "sh92B-_2O48",
+  "title": "How To Do A Cable Chest Press",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Cable_Chest_Press": {
+  "videoId": "sh92B-_2O48",
+  "title": "How To Do A Cable Chest Press",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "close"
+ },
+ "Decline_Push-Up": {
+  "videoId": "lxBwW6xAQ10",
+  "title": "Decline Explosive Push-Up | Exercise Guide",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Push-Ups_With_Feet_Elevated": {
+  "videoId": "HFT890C4dvw",
+  "title": "Feet Elevated Push Up",
+  "channel": "E3 Rehab Exercise Library",
+  "start": 0,
+  "match": "exact"
+ },
+ "Incline_Push-Up": {
+  "videoId": "0JUrOH--Kdk",
+  "title": "How to do an Incline Push-Up | Proper Form & Technique | NASM",
+  "channel": "National Academy of Sports Medicine (NASM)",
+  "start": 0,
+  "match": "exact"
+ },
+ "Decline_Dumbbell_Flyes": {
+  "videoId": "JFm8KbhjibM",
+  "title": "Flat Dumbbell Flye",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Dumbbell_Flyes": {
+  "videoId": "JFm8KbhjibM",
+  "title": "Flat Dumbbell Flye",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Incline_Dumbbell_Flyes": {
+  "videoId": "8oR5hBwbIBc",
+  "title": "Incline Dumbbell Flye",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Low_Cable_Crossover": {
+  "videoId": "Dam_6ODpYEE",
+  "title": "Low to High Cable Fly",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Wide-Grip_Barbell_Bench_Press": {
+  "videoId": "EeE3f4VWFDo",
+  "title": "Wide Grip Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Bent-Arm_Dumbbell_Pullover": {
+  "videoId": "jQjWlIwG4sI",
+  "title": "Dumbbell Pullover",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Incline_Cable_Flye": {
+  "videoId": "7SqnWtgrFZQ",
+  "title": "Incline Cable Fly - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Military_Press": {
+  "videoId": "G2qpTG1Eh40",
+  "title": "Standing Barbell Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Dumbbell_Press": {
+  "videoId": "HzIiNhHhhtA",
+  "title": "Seated Dumbbell Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Machine_Shoulder_Military_Press": {
+  "videoId": "WvLMauqrnK8",
+  "title": "Machine Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Arnold_Dumbbell_Press": {
+  "videoId": "X60-yTMOJfw",
+  "title": "Arnold Dumbbell Press - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Front_Dumbbell_Raise": {
+  "videoId": "hRJ6tR5-if0",
+  "title": "Dumbbell Front Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_One-Arm_Shoulder_Press": {
+  "videoId": "Raemd3qWgJc",
+  "title": "Standing Dumbbell Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Standing_Dumbbell_Press": {
+  "videoId": "Raemd3qWgJc",
+  "title": "Standing Dumbbell Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leverage_Shoulder_Press": {
+  "videoId": "WvLMauqrnK8",
+  "title": "Machine Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Smith_Machine_Overhead_Shoulder_Press": {
+  "videoId": "OLqZDUUD2b0",
+  "title": "Smith Machine Seated Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Shoulder_Press": {
+  "videoId": "U9X0hMArmqk",
+  "title": "Alternating Cable Overhead Press",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Front_Cable_Raise": {
+  "videoId": "yIoAcMD3jcE",
+  "title": "Cable Underhand Front Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Seated_Barbell_Military_Press": {
+  "videoId": "uiYOYMDiA44",
+  "title": "Seated Barbell Military Press - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Shoulder_Press": {
+  "videoId": "IuzRCN6eG6Y",
+  "title": "Seated Barbell Shoulder Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Shoulder_Press": {
+  "videoId": "tzZMsrzG_zE",
+  "title": "Dumbbell Shoulder Press - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Kettlebell_Seated_Press": {
+  "videoId": "isgW66_B2LY",
+  "title": "Kettlebell Seated Press - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Side_Lateral_Raise": {
+  "videoId": "OuG1smZTsQQ",
+  "title": "Lateral Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Seated_Lateral_Raise": {
+  "videoId": "lq7eLC30b9w",
+  "title": "Leaning Cable Lateral Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Seated_Side_Lateral_Raise": {
+  "videoId": "g_7iXXBrCkY",
+  "title": "How to Seated Dumbbell Side Lateral Raise with Hunter Labrada | Exercise Guide",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "One-Arm_Incline_Lateral_Raise": {
+  "videoId": "z3PRz2aVA10",
+  "title": "Incline Dumbbell Lateral Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Upright_Barbell_Row": {
+  "videoId": "um3VVzqunPU",
+  "title": "Barbell Upright Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "One-Arm_Side_Laterals": {
+  "videoId": "OuG1smZTsQQ",
+  "title": "Lateral Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Standing_Dumbbell_Upright_Row": {
+  "videoId": "Ub6QruNKfbY",
+  "title": "Dumbbell Upright Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Reverse_Machine_Flyes": {
+  "videoId": "5YK4bgzXDp0",
+  "title": "Machine Reverse Flye",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Face_Pull": {
+  "videoId": "-MODnZdnmAQ",
+  "title": "Cable Rope Facepull",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Reverse_Flyes": {
+  "videoId": "WCvRMULhUVU",
+  "title": "Reverse Flyes - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Rear_Delt_Fly": {
+  "videoId": "qz1OLup4W_M",
+  "title": "Cable Single Arm Rear Delt Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench": {
+  "videoId": "DEeUsQ9rCso",
+  "title": "Seated Bent Over Rear Delt Raise - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Band_Pull_Apart": {
+  "videoId": "Xg58d9lDWME",
+  "title": "Band Pull-Apart | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Rear_Delt_Row": {
+  "videoId": "XagV4XfG9fo",
+  "title": "Barbell Rear Delt Row - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Bent-Over_Rear_Delt_Raise": {
+  "videoId": "DEeUsQ9rCso",
+  "title": "Seated Bent Over Rear Delt Raise - Shoulder Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Shrug": {
+  "videoId": "M_MjF5Nm_h4",
+  "title": "Barbell Shrug",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Shrug": {
+  "videoId": "_t3lrPI6Ns4",
+  "title": "Dumbbell Shrug",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leverage_Shrug": {
+  "videoId": "nDyC21LQKUk",
+  "title": "Machine Shrugs",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Shrugs": {
+  "videoId": "YykmcX2b-LY",
+  "title": "Cable Shrug",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Upright_Cable_Row": {
+  "videoId": "qr3ziolhjvQ",
+  "title": "Cable Upright Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Upright_Row": {
+  "videoId": "QIpa-9dtkgA",
+  "title": "Smith Machine Upright Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Shrug_Behind_The_Back": {
+  "videoId": "M_MjF5Nm_h4",
+  "title": "Barbell Shrug",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Scapular_Pull-Up": {
+  "videoId": "tBg1uk2K964",
+  "title": "Scapular Pull-Up",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Pullups": {
+  "videoId": "iWpoegdfgtc",
+  "title": "Normal Grip Pullup",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Chin-Up": {
+  "videoId": "9JC1EwqezGY",
+  "title": "Underhand Pullup",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Wide-Grip_Lat_Pulldown": {
+  "videoId": "YCKPD4BSD2E",
+  "title": "Wide Grip Pulldown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Close-Grip_Front_Lat_Pulldown": {
+  "videoId": "GRHLNfmr_oI",
+  "title": "Narrow Grip Pulldown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Underhand_Cable_Pulldowns": {
+  "videoId": "VprlTxpB1rk",
+  "title": "Underhand Pulldown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Straight-Arm_Pulldown": {
+  "videoId": "G9uNaXGTJ4w",
+  "title": "Straight Arm Pulldown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "One_Arm_Lat_Pulldown": {
+  "videoId": "8eG33PwWPHc",
+  "title": "Perfect Your Single Arm Lat Pulldown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Band_Assisted_Pull-Up": {
+  "videoId": "8ygapPMYK1I",
+  "title": "Assisted Normal Grip Pullup",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Bent-Arm_Barbell_Pullover": {
+  "videoId": "4B-BrBH17uM",
+  "title": "Bent Arm Dumbbell Pullover - Chest / Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "V-Bar_Pulldown": {
+  "videoId": "--utaPT7XYQ",
+  "title": "Parallel Pulldown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Weighted_Pull_Ups": {
+  "videoId": "iWpoegdfgtc",
+  "title": "Normal Grip Pullup",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Bent_Over_Barbell_Row": {
+  "videoId": "6FZHJGzMFEc",
+  "title": "Barbell Bent Over Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Cable_Rows": {
+  "videoId": "UCXxvVItLoM",
+  "title": "Seated Cable Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "One-Arm_Dumbbell_Row": {
+  "videoId": "cpI-Q3VQrEA",
+  "title": "One-Arm Dumbbell Row - Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "T-Bar_Row_with_Handle": {
+  "videoId": "yPis7nlbqdY",
+  "title": "T Bar Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leverage_Iso_Row": {
+  "videoId": "opjbouBmUWg",
+  "title": "Hammer Low Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Dumbbell_Incline_Row": {
+  "videoId": "tZUYS7X50so",
+  "title": "Incline Dumbbell Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Bent_Over_Two-Dumbbell_Row": {
+  "videoId": "--gDUDFKx6Q",
+  "title": "Bent Over Two Dumbbell Row - Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Incline_Bench_Pull": {
+  "videoId": "0UBRfiO4zDs",
+  "title": "Chest Supported Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Leverage_High_Row": {
+  "videoId": "gg5hwJuv6KI",
+  "title": "Hammer High Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Bent_Over_Row": {
+  "videoId": "3QcJggd_L24",
+  "title": "Smith Machine Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Inverted_Row": {
+  "videoId": "KOaCM1HMwU0",
+  "title": "Inverted Row",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Reverse_Grip_Bent-Over_Rows": {
+  "videoId": "SHED5899rnY",
+  "title": "Yates Row Reverse Grip | Exercise Guide",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Lying_T-Bar_Row": {
+  "videoId": "w0KnlQ-b7jw",
+  "title": "Lying T-Bar Row - Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_One-arm_Cable_Pulley_Rows": {
+  "videoId": "_HuCbiiHGk0",
+  "title": "Single Arm Seated Cable Row",
+  "channel": "Functional Bodybuilding",
+  "start": 0,
+  "match": "exact"
+ },
+ "One-Arm_Kettlebell_Row": {
+  "videoId": "cpI-Q3VQrEA",
+  "title": "One-Arm Dumbbell Row - Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Barbell_Deadlift": {
+  "videoId": "AweC3UaM14o",
+  "title": "Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Hyperextensions_Back_Extensions": {
+  "videoId": "5_ejbGfdAQE",
+  "title": "45 Degree Back Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Rack_Pulls": {
+  "videoId": "u7NE34Vw81w",
+  "title": "Rack Pulls - Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Good_Morning": {
+  "videoId": "dEJ0FTm-CEk",
+  "title": "High Bar Good Morning",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Reverse_Hyperextension": {
+  "videoId": "ROV6iVsSJSE",
+  "title": "Reverse Hyper | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "exact"
+ },
+ "Deficit_Deadlift": {
+  "videoId": "X-uKkAukJVA",
+  "title": "Deficit Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Good_Mornings": {
+  "videoId": "XKXmApXuVUw",
+  "title": "Seated Good Morning | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "exact"
+ },
+ "Hyperextensions_With_No_Hyperextension_Bench": {
+  "videoId": "hhq86gJvrvo",
+  "title": "Superman - Back Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Curl": {
+  "videoId": "JnLFSFurrqQ",
+  "title": "Barbell Curl Normal Grip",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "EZ-Bar_Curl": {
+  "videoId": "S_i3SEVgKWU",
+  "title": "EZ-Bar Curl - Biceps Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Alternate_Bicep_Curl": {
+  "videoId": "iixND1P2lik",
+  "title": "Alternating Dumbbell Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Hammer_Curls": {
+  "videoId": "XOEL4MgekYE",
+  "title": "Hammer Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Incline_Dumbbell_Curl": {
+  "videoId": "aTYlqC_JacQ",
+  "title": "Incline Dumbbell Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Preacher_Curl": {
+  "videoId": "sxA__DoLsgo",
+  "title": "EZ Bar Preacher Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Biceps_Cable_Curl": {
+  "videoId": "opFVuRi_3b8",
+  "title": "Cable EZ Bar Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Wide-Grip_Standing_Barbell_Curl": {
+  "videoId": "JnLFSFurrqQ",
+  "title": "Barbell Curl Normal Grip",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Concentration_Curls": {
+  "videoId": "ZcU2hN76UyA",
+  "title": "Concentration Curls - Biceps Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cross_Body_Hammer_Curl": {
+  "videoId": "XOEL4MgekYE",
+  "title": "Hammer Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Dumbbell_Bicep_Curl": {
+  "videoId": "3OZ2MT_5r3Q",
+  "title": "Dumbbell Bicep Curl - Bicep Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "One_Arm_Dumbbell_Preacher_Curl": {
+  "videoId": "fuK3nFvwgXk",
+  "title": "Dumbbell Single Arm Preacher Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Machine_Bicep_Curl": {
+  "videoId": "Ja6ZlIDONac",
+  "title": "Machine Preacher Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Machine_Preacher_Curls": {
+  "videoId": "Ja6ZlIDONac",
+  "title": "Machine Preacher Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Preacher_Curl": {
+  "videoId": "XT9aQyy5Vmg",
+  "title": "Cable Preacher Curl",
+  "channel": "Functional Bodybuilding",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Hammer_Curls_-_Rope_Attachment": {
+  "videoId": "vsarApmqJmo",
+  "title": "How To: Cable Hammer Curl | Shaun Stafford",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Close-Grip_EZ_Bar_Curl": {
+  "videoId": "cdmnvo3augg",
+  "title": "EZ Bar Curl Narrow Grip",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Spider_Curl": {
+  "videoId": "WG3vdcq__I0",
+  "title": "EZ Bar Spider Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Drag_Curl": {
+  "videoId": "ZHa0OAcn7Bc",
+  "title": "Barbell Drag Curl - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Zottman_Curl": {
+  "videoId": "FSGDM9-dZ9w",
+  "title": "Zottman Curl | Exercise Guide",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Lying_Cable_Curl": {
+  "videoId": "G1ZaD-pAQ38",
+  "title": "Lying Rope Cable Curl",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Triceps_Pushdown_-_Rope_Attachment": {
+  "videoId": "-xa-6cQaZKY",
+  "title": "Rope Pushdown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Triceps_Pushdown": {
+  "videoId": "VpoMbQ-bpHI",
+  "title": "Cable Triceps Pushdown with a Straight Bar",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Close-Grip_Barbell_Bench_Press": {
+  "videoId": "g4VkufehmUU",
+  "title": "RP Close Grip Bench Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dips_-_Triceps_Version": {
+  "videoId": "WNMqN2O2MSs",
+  "title": "Dips - Triceps Version - Tricep Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "EZ-Bar_Skullcrusher": {
+  "videoId": "l3rHYPtMUo8",
+  "title": "Barbell Skullcrusher",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Triceps_Overhead_Extension_with_Rope": {
+  "videoId": "kqidUIf1eJE",
+  "title": "Rope Overhead Triceps Extension",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Dumbbell_Triceps_Extension": {
+  "videoId": "ntBjdnckWgo",
+  "title": "Dumbbell Triceps Extension - Tricep Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Bench_Dips": {
+  "videoId": "WVeZDBhZwLA",
+  "title": "How to do a Bench Dip  | Proper Form & Technique | NASM",
+  "channel": "National Academy of Sports Medicine (NASM)",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Overhead_Barbell_Triceps_Extension": {
+  "videoId": "q5X9thiKofE",
+  "title": "Barbell Triceps Overhead Extension",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Tricep_Dumbbell_Kickback": {
+  "videoId": "HyqTb_jE_oI",
+  "title": "Tricep Dumbbell Kickback - Tricep Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Triceps_Press": {
+  "videoId": "kZ-ReOdn2qk",
+  "title": "How to do a Seated Single-Arm Dumbbell Tricep Extension",
+  "channel": "National Academy of Sports Medicine (NASM)",
+  "start": 0,
+  "match": "close"
+ },
+ "Machine_Triceps_Extension": {
+  "videoId": "Bx8ga1BLHLE",
+  "title": "Machine Triceps Extension",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_One_Arm_Tricep_Extension": {
+  "videoId": "HCP5ZxpbaCA",
+  "title": "Single Arm Overhead Cable Tricep Extension",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Reverse_Grip_Triceps_Pushdown": {
+  "videoId": "Xw3MsQTwH_Q",
+  "title": "Reverse-Grip Tricep Pushdown | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "exact"
+ },
+ "Triceps_Pushdown_-_V-Bar_Attachment": {
+  "videoId": "6Fzep104f0s",
+  "title": "Cable Triceps Pushdown",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Push-Ups_-_Close_Triceps_Position": {
+  "videoId": "Lz1aFtuNvEQ",
+  "title": "Narrow Pushup",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_One-Arm_Triceps_Extension": {
+  "videoId": "lUKXtm-i21U",
+  "title": "Single Arm Dumbbell Overhead Tricep Extension - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Tate_Press": {
+  "videoId": "qcMoJGKVpcw",
+  "title": "Dumbbell Tate Press",
+  "channel": "Functional Bodybuilding",
+  "start": 0,
+  "match": "exact"
+ },
+ "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench": {
+  "videoId": "lfQR7oVS8eo",
+  "title": "Barbell Standing Wrist Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Reverse_Barbell_Curl": {
+  "videoId": "TUX58GM5fRQ",
+  "title": "Barbell Reverse Curl",
+  "channel": "Functional Bodybuilding",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Dumbbell_Palms-Up_Wrist_Curl": {
+  "videoId": "2wPpcJBe03o",
+  "title": "Dumbbell Bench Wrist Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Wrist_Curl": {
+  "videoId": "WVAaKJvToe0",
+  "title": "Cable Wrist Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Reverse_Cable_Curl": {
+  "videoId": "0E5Itn9tw6A",
+  "title": "Cable Reverse Curl",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Wrist_Roller": {
+  "videoId": "-lOFG0U_rlY",
+  "title": "Wrist Roller - Forearm Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Dumbbell_Reverse_Curl": {
+  "videoId": "hUA-fIpM7nA",
+  "title": "Dumbbell Reverse Curl - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Plate_Pinch": {
+  "videoId": "jFTV3DQf3HE",
+  "title": "How To Do Plate Pinches",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Crunch": {
+  "videoId": "3qjoXDTuyOE",
+  "title": "Cable Crunch - Abs / Core Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Hanging_Leg_Raise": {
+  "videoId": "7FwGZ8qY5OU",
+  "title": "Hanging Straight Leg Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Knee_Hip_Raise_On_Parallel_Bars": {
+  "videoId": "RD_A-Z15ER4",
+  "title": "Hanging Knee Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Ab_Roller": {
+  "videoId": "SBO5aFR09D4",
+  "title": "How To Do Ab Wheel Roll Outs",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Plank": {
+  "videoId": "tgbrMdfuGJA",
+  "title": "Plank / Planking - Ab Exercises - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Ab_Crunch_Machine": {
+  "videoId": "-OUSBPnHvsQ",
+  "title": "Machine Crunch",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Decline_Crunch": {
+  "videoId": "N7hf1_vcX5w",
+  "title": "How To Do Decline Sit Ups",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "close"
+ },
+ "Cable_Reverse_Crunch": {
+  "videoId": "OUznlJnlgP0",
+  "title": "Cable Reverse Crunch",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists": {
+  "videoId": "3qjoXDTuyOE",
+  "title": "Cable Crunch - Abs / Core Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Rope_Crunch": {
+  "videoId": "6GMKPQVERzw",
+  "title": "Rope Crunch",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Crunches": {
+  "videoId": "YdZakh0Pkwc",
+  "title": "Crunches - Ab Exercises - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Flat_Bench_Lying_Leg_Raise": {
+  "videoId": "q0JVBRHoLz4",
+  "title": "Supine Leg Raises",
+  "channel": "Functional Bodybuilding",
+  "start": 0,
+  "match": "close"
+ },
+ "Reverse_Crunch": {
+  "videoId": "lmSP-c1X_iY",
+  "title": "Reverse Crunch - Abs / Core Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Sit-Up": {
+  "videoId": "10mp1wusuzM",
+  "title": "Sit Up - Core / Abs - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Ab_Rollout_-_On_Knees": {
+  "videoId": "SBO5aFR09D4",
+  "title": "How To Do Ab Wheel Roll Outs",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "close"
+ },
+ "Standing_Cable_Wood_Chop": {
+  "videoId": "iTmMPyDzeYA",
+  "title": "Standing Cable Wood Chop  - Core / Abs - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Pallof_Press": {
+  "videoId": "pgYNSUWUJOs",
+  "title": "Palloff Press - Shoulder / Core Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Russian_Twist": {
+  "videoId": "Nl-txzo-7WQ",
+  "title": "Russian Twist - Ab Exercises - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "One-Arm_High-Pulley_Cable_Side_Bends": {
+  "videoId": "tHD9_l-eBvg",
+  "title": "High Cable Side Bend",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Side_Bend": {
+  "videoId": "UUQHeBRE_Wo",
+  "title": "Dumbbell Side Bend - Core / Abs - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Side_Bridge": {
+  "videoId": "44ND4bOB-T0",
+  "title": "How to do a Side Plank  | Proper Form & Technique | NASM",
+  "channel": "National Academy of Sports Medicine (NASM)",
+  "start": 0,
+  "match": "exact"
+ },
+ "Decline_Oblique_Crunch": {
+  "videoId": "DCKzQWNM22Q",
+  "title": "Decline Oblique Crunch",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Side_Bend": {
+  "videoId": "9_kAFDM6l6o",
+  "title": "Barbell Side Bend - Core / Abs - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Landmine_180s": {
+  "videoId": "4dGj7rES9pY",
+  "title": "Landmine Oblique Twist",
+  "channel": "Functional Bodybuilding",
+  "start": 0,
+  "match": "close"
+ },
+ "Seated_Barbell_Twist": {
+  "videoId": "2Fxy16og_dA",
+  "title": "Standing Barbell Twist | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "close"
+ },
+ "Cable_Russian_Twists": {
+  "videoId": "Nl-txzo-7WQ",
+  "title": "Russian Twist - Ab Exercises - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "close"
+ },
+ "Pallof_Press_With_Rotation": {
+  "videoId": "GfTQ0RLZ7GA",
+  "title": "Pallof Press | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "close"
+ },
+ "Oblique_Crunches": {
+  "videoId": "q0QyCrpiNgI",
+  "title": "How To Do Side Crunches",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "close"
+ },
+ "Barbell_Hip_Thrust": {
+  "videoId": "EF7jXP17DPE",
+  "title": "Barbell Hip Thrust",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Barbell_Glute_Bridge": {
+  "videoId": "DQv1IMQDbE4",
+  "title": "How To Do A Barbell Glute Bridge",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Pull_Through": {
+  "videoId": "pv8e6OSyETE",
+  "title": "Cable Pull Through",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "One-Legged_Cable_Kickback": {
+  "videoId": "xO5WVJGVJ2w",
+  "title": "One-Legged Cable Kickback - Leg Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Single_Leg_Glute_Bridge": {
+  "videoId": "sVfp4LN9niA",
+  "title": "How To  Do A Single Leg Glute Bridge",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Glute_Kickback": {
+  "videoId": "Ibwp50t3b1Y",
+  "title": "Quadruped Cable Glute Kickback",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Butt_Lift_Bridge": {
+  "videoId": "tl6xvm4-Qk0",
+  "title": "How To Properly Perform The Glute Bridge |#AskSquatU Show Ep. 39|",
+  "channel": "Squat University",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leg_Lift": {
+  "videoId": "pdP0uJXvc44",
+  "title": "Standing Banded Kickback",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Barbell_Squat": {
+  "videoId": "i7J5h7BJ07g",
+  "title": "High Bar Squat",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Front_Barbell_Squat": {
+  "videoId": "HHxNbhP16UE",
+  "title": "Front Squat",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leg_Press": {
+  "videoId": "yZmx_Ac3880",
+  "title": "Leg Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Hack_Squat": {
+  "videoId": "rYgNArpwE7E",
+  "title": "Hack Squat",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Leg_Extensions": {
+  "videoId": "m0FOpMEgero",
+  "title": "Leg Extension",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Goblet_Squat": {
+  "videoId": "nfX7IFK9UNI",
+  "title": "How to do a Goblet Squat  | Proper Form & Technique | NASM",
+  "channel": "National Academy of Sports Medicine (NASM)",
+  "start": 0,
+  "match": "exact"
+ },
+ "Split_Squat_with_Dumbbells": {
+  "videoId": "jNihW0WDIL4",
+  "title": "Split Squat",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Barbell_Walking_Lunge": {
+  "videoId": "_meXEWq5MOQ",
+  "title": "Barbell Walking Lunge",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Trap_Bar_Deadlift": {
+  "videoId": "v709aJKv-gM",
+  "title": "Trap Bar Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Lunges": {
+  "videoId": "eFWCn5iEbTU",
+  "title": "Dumbbell Walking Lunge",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Dumbbell_Squat": {
+  "videoId": "r9gqv3WF90I",
+  "title": "Dumbbell Squat - Leg Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Single-Leg_Split_Squat": {
+  "videoId": "j-TJxRRPu64",
+  "title": "Smith Machine Split Squat",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Squat": {
+  "videoId": "_jcAAqMMtnc",
+  "title": "Smith Machine Squat - Leg Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Bodyweight_Squat": {
+  "videoId": "l83R5PblSMA",
+  "title": "Leg exercise - How to bodyweight squat",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Bodyweight_Walking_Lunge": {
+  "videoId": "eFWCn5iEbTU",
+  "title": "Dumbbell Walking Lunge",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Single-Leg_Leg_Extension": {
+  "videoId": "m0FOpMEgero",
+  "title": "Leg Extension",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Barbell_Lunge": {
+  "videoId": "_meXEWq5MOQ",
+  "title": "Barbell Walking Lunge",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Box_Squat": {
+  "videoId": "rRihE4weYg4",
+  "title": "How to Box Squat (feat. Donnie Thompson)",
+  "channel": "Squat University",
+  "start": 0,
+  "match": "exact"
+ },
+ "Wide_Stance_Barbell_Squat": {
+  "videoId": "JXdGBp_YYz0",
+  "title": "Wide-Stance Barbell Squat | Exercise Guide (F)",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Dumbbell_Rear_Lunge": {
+  "videoId": "TQfhY5oJ_Sc",
+  "title": "Reverse Lunge",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Dumbbell_Step_Ups": {
+  "videoId": "7AtIjR-QqVA",
+  "title": "Dumbbell Step Ups - Leg Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Narrow_Stance_Leg_Press": {
+  "videoId": "yZmx_Ac3880",
+  "title": "Leg Press",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Romanian_Deadlift": {
+  "videoId": "_oyxCn2iSjU",
+  "title": "HOW TO DO ROMANIAN DEADLIFTS (RDLs): Build Beefy Hamstrings With Perfect Technique",
+  "channel": "Jeff Nippard",
+  "start": 0,
+  "match": "exact"
+ },
+ "Lying_Leg_Curls": {
+  "videoId": "n5WDXD_mpVY",
+  "title": "Lying Leg Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Leg_Curl": {
+  "videoId": "Orxowest56U",
+  "title": "Seated Leg Curl",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Stiff-Legged_Dumbbell_Deadlift": {
+  "videoId": "cYKYGwcg0U8",
+  "title": "Dumbbell Stiff Legged Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Glute_Ham_Raise": {
+  "videoId": "SBGYSfoqyfU",
+  "title": "Glute Ham Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Stiff-Legged_Deadlift": {
+  "videoId": "CN_7cz3P-1U",
+  "title": "Stiff Legged Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Stiff-Legged_Barbell_Deadlift": {
+  "videoId": "CN_7cz3P-1U",
+  "title": "Stiff Legged Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Sumo_Deadlift": {
+  "videoId": "pfSMst14EFk",
+  "title": "Sumo Deadlift",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Natural_Glute_Ham_Raise": {
+  "videoId": "SBGYSfoqyfU",
+  "title": "Glute Ham Raise",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "close"
+ },
+ "Thigh_Adductor": {
+  "videoId": "CjAVezAggkI",
+  "title": "How To Use The Seated Thigh Adduction (Hip Adduction) Machine",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Cable_Hip_Adduction": {
+  "videoId": "bXVULr7JZ-k",
+  "title": "Cable Hip Adduction",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Plie_Dumbbell_Squat": {
+  "videoId": "Gi6qyetXQNk",
+  "title": "Dual Dumbbell Sumo Squat",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Thigh_Abductor": {
+  "videoId": "G_8LItOiZ0Q",
+  "title": "How To Use The Seated Hip Abductor (Outer Thigh)",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Monster_Walk": {
+  "videoId": "UX-hIEbWpCA",
+  "title": "Monster Walk | Olympic Weightlifting Exercise Library",
+  "channel": "Catalyst Athletics",
+  "start": 0,
+  "match": "exact"
+ },
+ "Band_Hip_Adductions": {
+  "videoId": "CRpDEFu-a9c",
+  "title": "Standing Band Hip Abduction",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Calf_Raises": {
+  "videoId": "MAMzF7iZNkc",
+  "title": "Standing Calf Raises - Calves Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Seated_Calf_Raise": {
+  "videoId": "3ZRe_QpvRPg",
+  "title": "How To Do A Seated Calf Raise",
+  "channel": "PureGym",
+  "start": 0,
+  "match": "exact"
+ },
+ "Calf_Press_On_The_Leg_Press_Machine": {
+  "videoId": "KxEYX_cuesM",
+  "title": "Leg Press Calves",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Dumbbell_Calf_Raise": {
+  "videoId": "wxwY7GXxL4k",
+  "title": "Standing Dumbbell Calf Raises - Calf Exercise - Bodybuilding.com",
+  "channel": "Bodybuilding.com",
+  "start": 0,
+  "match": "exact"
+ },
+ "Standing_Barbell_Calf_Raise": {
+  "videoId": "LnWEIjIls-M",
+  "title": "Standing Calf Raise",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "close"
+ },
+ "Barbell_Seated_Calf_Raise": {
+  "videoId": "PMYBu2wyczo",
+  "title": "Seated Barbell Calf Raises - OPEX Exercise Library",
+  "channel": "OPEX Fitness",
+  "start": 0,
+  "match": "exact"
+ },
+ "Smith_Machine_Calf_Raise": {
+  "videoId": "hh5516HCu4k",
+  "title": "Smith Machine Calves",
+  "channel": "Renaissance Periodization",
+  "start": 0,
+  "match": "exact"
+ }
+}

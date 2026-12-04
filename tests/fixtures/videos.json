@@ -1,0 +1,12 @@
+{
+  "Barbell_Bench_Press_-_Medium_Grip": { "videoId": "FIXTUREvid1", "title": "Fixture: bench press technique", "channel": "Renaissance Periodization", "start": 12, "match": "exact", "more": [] },
+  "Barbell_Curl": { "videoId": "FIXTUREvid2", "title": "Fixture: barbell curl technique", "channel": "Renaissance Periodization", "start": 0, "match": "exact",
+    "more": [
+      { "videoId": "FIXTUREsh01", "title": "Fixture short 1: barbell curl", "channel": "Demic", "start": 0, "match": "exact", "vertical": true },
+      { "videoId": "FIXTUREsh02", "title": "Fixture short 2: curl mistakes", "channel": "Demic", "start": 3, "match": "exact", "vertical": true },
+      { "videoId": "not valid!!", "title": "Fixture: invalid short is dropped", "channel": "Demic", "vertical": true },
+      { "videoId": "FIXTUREsh03", "title": "Fixture short 3: EZ-bar curl (close)", "channel": "Demic", "start": 0, "match": "close", "vertical": true }
+    ] },
+  "Incline_Dumbbell_Press": { "videoId": "FIXTUREvid3", "title": "Fixture: incline press (similar variation)", "channel": "Jeff Nippard", "start": 0, "match": "close" },
+  "Dumbbell_Flyes": { "videoId": "bad id with spaces", "title": "Fixture: invalid id is ignored", "channel": "X", "start": 0, "match": "exact" }
+}

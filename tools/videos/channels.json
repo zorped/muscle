@@ -1,0 +1,95 @@
+{
+  "_note": "name = YouTube oEmbed author_name (what is stored in videos.json 'channel'). tier 1 = preferred. build_videos.py/validate.py refuse any video whose channel is not listed here.",
+  "channels": [
+    {
+      "name": "Renaissance Periodization",
+      "handle": "@RenaissancePeriodization",
+      "tier": 1,
+      "why": "Dr Mike Israetel's team; ~150 short single-exercise technique demos, named by the owner."
+    },
+    {
+      "name": "Jeff Nippard",
+      "handle": "@JeffNippard",
+      "tier": 2,
+      "why": "Evidence-based natural bodybuilder, technique-focused tutorials."
+    },
+    {
+      "name": "Jeremy Ethier",
+      "handle": "@JeremyEthier",
+      "tier": 2,
+      "why": "Evidence-based, form-focused (mostly long 'mistakes' videos, so none used)."
+    },
+    {
+      "name": "Squat University",
+      "handle": "@SquatUniversity",
+      "tier": 2,
+      "why": "Dr Aaron Horschig, physical therapist; squat/hinge technique."
+    },
+    {
+      "name": "Alan Thrall",
+      "handle": "@AlanThrall",
+      "tier": 2,
+      "why": "Experienced strength coach (none used; videos long)."
+    },
+    {
+      "name": "Muscle & Strength",
+      "handle": "@MuscleandStrength",
+      "tier": 3,
+      "why": "Established training site (none used)."
+    },
+    {
+      "name": "National Academy of Sports Medicine (NASM)",
+      "handle": null,
+      "tier": 3,
+      "why": "Certification body; short 'Proper Form & Technique' demos."
+    },
+    {
+      "name": "ACE Fitness",
+      "handle": "@ACEFitness",
+      "tier": 3,
+      "why": "Certification body (none used)."
+    },
+    {
+      "name": "Bodybuilding.com",
+      "handle": "@bodybuildingcom",
+      "tier": 3,
+      "why": "Exercise names match this dataset (it derives from their database); short clean demos. Note: also a supplement retailer."
+    },
+    {
+      "name": "PureGym",
+      "handle": null,
+      "tier": 4,
+      "why": "UK gym chain, trainer-led ~15 s demos for common machines/lifts."
+    },
+    {
+      "name": "OPEX Fitness",
+      "handle": null,
+      "tier": 4,
+      "why": "Coaching/education company, large 'Exercise Library' of short demos."
+    },
+    {
+      "name": "Catalyst Athletics",
+      "handle": null,
+      "tier": 4,
+      "why": "Greg Everett's weightlifting coaching site, 'Exercise Library' demos."
+    },
+    {
+      "name": "Functional Bodybuilding",
+      "handle": null,
+      "tier": 4,
+      "why": "Ben Pollack's coaching brand; short exercise demos."
+    },
+    {
+      "name": "E3 Rehab Exercise Library",
+      "handle": null,
+      "tier": 4,
+      "why": "Physical-therapy exercise library, short demos."
+    },
+    {
+      "name": "DEMIC",
+      "handle": "@officialdemic",
+      "tier": 5,
+      "why": "Named by the owner. 3D-animated mannequin exercise shorts (vertical). Used ONLY for the optional 'more' shorts list, plus a few primary slots where no real-person demo was found. Not a named coach; see README."
+    }
+  ]
+}

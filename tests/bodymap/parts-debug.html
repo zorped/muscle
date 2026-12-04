@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- Debug view of public/js/body-data.js: every muscle/part in a distinct colour (hover for its id).
+     Serve the project root (not public/), e.g. `python3 -m http.server 8791` from the project dir, then open
+     /tests/bodymap/parts-debug.html?view=front|back&vb=<x y w h> -->
+<meta charset="utf-8"><body style="margin:0;background:#222">
+<script type="module">
+import { VIEWS } from '../../public/js/body-data.js';
+const q = new URLSearchParams(location.search);
+const view = q.get('view') || 'front', vb = q.get('vb') || VIEWS[view].viewBox;
+const pal = ['#e6194b','#3cb44b','#ffe119','#4363d8','#f58231','#911eb4','#46f0f0','#f032e6','#bcf60c','#fabebe','#008080','#e6beff','#9a6324','#800000','#aaffc3','#808000','#ffd8b1','#000075','#808080','#ffffff'];
+const keys = [...new Set(VIEWS[view].parts.map(p => p[1] || p[0] || '-'))];
+const v = VIEWS[view];
+let s = `<svg viewBox="${vb}" width="1000" height="1000"><defs>${v.clips.map((d,i)=>`<clipPath id="c${i}"><path d="${d}"/></clipPath>`).join('')}</defs><path d="${v.outline}" fill="#333" stroke="#999" stroke-width=".5"/>`;
+for (const [m,p,d,clips] of v.parts) {
+  const k = p || m || '-'; const col = m ? pal[keys.indexOf(k) % pal.length] : '#555';
+  s += (clips||[]).reduceRight((acc,c)=>`<g clip-path="url(#c${c})">${acc}</g>`, `<path d="${d}" fill="${col}" stroke="#000" stroke-width=".4"><title>${k}</title></path>`);
+}
+document.body.innerHTML = s + '</svg>';
+</script>
