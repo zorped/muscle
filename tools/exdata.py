@@ -603,10 +603,12 @@ PARTS = {
          "The teardrop above the inner knee; loaded most near full knee extension and by narrow-stance work."),
     ],
     "calves": [
-        ("gastrocnemius", "Gastrocnemius", "Gastrocnemius", ["back"],
-         "The big, visible calf muscle; it crosses the knee, so it works best with straight legs, as in standing raises."),
-        ("soleus", "Soleus", "Soleus", ["back"],
-         "The deeper calf muscle under the gastrocnemius; with knees bent the gastroc goes slack, so seated raises load it."),
+        ("gastrocnemius-medial", "Gastroc (medial head)", "Gastrocnemius, medial head", ["back", "front"],
+         "The larger inner head of the upper calf; crosses the knee so straight-knee raises load it heavily — turning toes slightly outward (15–20°) biases it slightly more."),
+        ("gastrocnemius-lateral", "Gastroc (lateral head)", "Gastrocnemius, lateral head", ["back"],
+         "The outer head of the upper calf; crosses the knee so straight-knee raises load it heavily — turning toes slightly inward (15–20°) biases it slightly more."),
+        ("soleus", "Soleus", "Soleus", ["back", "front"],
+         "The deeper calf muscle under the gastrocnemius; with knees bent the gastroc goes slack, so seated raises isolate it."),
     ],
 }
 
@@ -657,8 +659,11 @@ EMPH = {
     "Narrow_Stance_Leg_Press": ["vastus-medialis"], "Dumbbell_Step_Ups": ["vastus-medialis"],
     "Wide_Stance_Barbell_Squat": ["vastus-lateralis"],
     # calves
-    "Standing_Calf_Raises": ["gastrocnemius"], "Standing_Barbell_Calf_Raise": ["gastrocnemius"],
-    "Standing_Dumbbell_Calf_Raise": ["gastrocnemius"], "Smith_Machine_Calf_Raise": ["gastrocnemius"],
-    "Calf_Press_On_The_Leg_Press_Machine": ["gastrocnemius"],
+    "Standing_Calf_Raises": ["gastrocnemius-medial", "gastrocnemius-lateral"],
+    "Standing_Barbell_Calf_Raise": ["gastrocnemius-medial", "gastrocnemius-lateral"],
+    "Standing_Dumbbell_Calf_Raise": ["gastrocnemius-medial", "gastrocnemius-lateral"],
+    "Smith_Machine_Calf_Raise": ["gastrocnemius-medial", "gastrocnemius-lateral"],
+    "Calf_Press_On_The_Leg_Press_Machine": ["gastrocnemius-medial", "gastrocnemius-lateral"],
+    "Calf_Press": ["gastrocnemius-medial", "gastrocnemius-lateral"],
     "Seated_Calf_Raise": ["soleus"], "Barbell_Seated_Calf_Raise": ["soleus"], "Dumbbell_Seated_One-Leg_Calf_Raise": ["soleus"],
 }

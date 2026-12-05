@@ -174,7 +174,7 @@ for d, box in pieces(V, "quadriceps"):
 for sd in ("L", "R"):
     ps = sorted([p for p in pieces(V, "calves") if side_of(V, p[1]) == sd], key=lambda p: lateral(V, p[1]))
     for i, (d, _) in enumerate(ps):
-        add(V, "calves", "gastrocnemius" if i == 0 else "soleus", d)
+        add(V, "calves", "gastrocnemius-medial" if i == 0 else "soleus", d)
 
 # Authored: tensor fasciae latae (hip abductor) in the gap between oblique, sartorius and vastus lateralis.
 TFL = [(265, 628), (272, 636), (271, 648), (262, 666), (250, 688), (249, 668), (253, 650), (258, 636)]
@@ -253,9 +253,14 @@ for sd in ("L", "R"):
         part = "brachioradialis" if i == 0 else ("forearm-flexors" if i == len(ps) - 1 else "forearm-extensors")
         add(V, "forearms", part, d)
 
-# Calves (back): the two big heads = gastrocnemius; the strips below/beside them = soleus.
-for d, box in pieces(V, "calves"):
-    add(V, "calves", "soleus" if box[1] > 1100 else "gastrocnemius", d)
+# Calves (back): inner upper head = medial gastrocnemius, outer upper head = lateral gastrocnemius; lower strips = soleus.
+for sd in ("L", "R"):
+    upper = sorted([p for p in pieces(V, "calves") if side_of(V, p[1]) == sd and p[1][1] <= 1100], key=lambda p: lateral(V, p[1]))
+    for i, (d, _) in enumerate(upper):
+        add(V, "calves", "gastrocnemius-medial" if i == 0 else "gastrocnemius-lateral", d)
+    for d, box in pieces(V, "calves"):
+        if side_of(V, box) == sd and box[1] > 1100:
+            add(V, "calves", "soleus", d)
 
 
 def vb(view):

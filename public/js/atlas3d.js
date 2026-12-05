@@ -666,11 +666,13 @@ export async function createAtlas3D(canvas, { onPick, onHover } = {}) {
       return 'none';
     }
 
-    if (state.selectedKey && entry.key === state.selectedKey) return 'emphasis';
+    // Selecting an individual 3D muscle or specific sub-part isolates ONLY that head/part
+    // (so Gastroc medial/lateral/Soleus or Upper chest don't also light up siblings underneath).
+    if (state.selectedKey) {
+      return entry.key === state.selectedKey ? 'emphasis' : 'none';
+    }
     if (state.part) {
-      if (entry.part === state.part) return 'emphasis';
-      if (entry.muscle === state.muscle) return 'primary';
-      return 'none';
+      return entry.part === state.part ? 'emphasis' : 'none';
     }
     if (state.muscle && entry.muscle === state.muscle) return 'emphasis';
     return 'none';

@@ -22,7 +22,8 @@ SOURCE_LIMITED = {"adductors", "abductors"}
 PARTS = {"chest": ["upper-chest", "mid-chest", "lower-chest"], "biceps": ["biceps-long-head", "biceps-short-head", "brachialis"],
          "triceps": ["triceps-long-head", "triceps-lateral-head", "triceps-medial-head"],
          "forearms": ["forearm-flexors", "forearm-extensors", "brachioradialis"], "abs": ["upper-abs", "lower-abs"],
-         "quads": ["rectus-femoris", "vastus-lateralis", "vastus-medialis"], "calves": ["gastrocnemius", "soleus"]}
+         "quads": ["rectus-femoris", "vastus-lateralis", "vastus-medialis"],
+         "calves": ["gastrocnemius-medial", "gastrocnemius-lateral", "soleus"]}
 PARENT = {p: m for m, ps in PARTS.items() for p in ps}
 errors, warns = [], []
 

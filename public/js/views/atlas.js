@@ -197,8 +197,11 @@ export function renderAtlas(root, arg1, arg2) {
     } else {
       currentMuscle = muscle;
       currentPart = part;
-      if (atlas && (muscle || part)) {
-        selectedEntry = atlas.entries.find((e) => (part && e.part === part) || (!part && e.muscle === muscle)) || null;
+      if (atlas && part) {
+        selectedEntry = atlas.entries.find((e) => e.part === part) || null;
+      } else if (atlas && muscle) {
+        const matches = atlas.entries.filter((e) => e.muscle === muscle);
+        selectedEntry = matches.length === 1 ? matches[0] : null;
       }
     }
 
@@ -206,8 +209,11 @@ export function renderAtlas(root, arg1, arg2) {
     if (layer) {
       patch.layer = layer;
     } else if (selectedEntry?.layer === 'deep' && atlas?.state.layer === 'all') {
-      // Deep muscles selected from browser: automatically switch to Split so user sees both context & deep anatomy!
-      patch.layer = 'split';
+      // Deep muscle picked from chips/browser: switch to Deep so both sides are fully exposed!
+      patch.layer = 'deep';
+    } else if (selectedEntry?.layer === 'superficial' && atlas?.state.layer === 'deep') {
+      // Superficial muscle picked while in Deep mode: bring superficial layer back into view!
+      patch.layer = 'all';
     }
 
     if (selectedEntry && atlas) {

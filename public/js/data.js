@@ -67,7 +67,20 @@ export function shortsFor(exId) {
   return out;
 }
 
-export const hasVideo = (exId) => !!videoFor(exId) || shortsFor(exId).length > 0;
+/** Verified Chris Bumstead (CBUM) short workout clips (`cbum`, up to 3 valid). */
+export function cbumFor(exId) {
+  const entry = db.videos[exId];
+  const list = entry && Array.isArray(entry.cbum) ? entry.cbum : [];
+  const seen = new Set();
+  const out = [];
+  for (const m of list) {
+    const v = normVideo(m);
+    if (v && !seen.has(v.videoId) && out.length < 3) { seen.add(v.videoId); out.push(v); }
+  }
+  return out;
+}
+
+export const hasVideo = (exId) => !!videoFor(exId) || cbumFor(exId).length > 0 || shortsFor(exId).length > 0;
 
 async function getJSON(url) {
   const r = await fetch(url, { cache: 'no-cache' });

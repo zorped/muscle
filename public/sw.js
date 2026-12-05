@@ -1,6 +1,6 @@
 // Offline-first PWA service worker for Muscle (subpath-safe for GitHub Pages).
-const SHELL_CACHE = 'muscle-shell-v5';
-const MEDIA_CACHE = 'muscle-media-v5';
+const SHELL_CACHE = 'muscle-shell-v6';
+const MEDIA_CACHE = 'muscle-media-v6';
 
 const SHELL_FILES = [
   './',

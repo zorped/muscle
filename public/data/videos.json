@@ -46,6 +46,26 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "x7RcUWS7p58",
+    "title": "Perfect Bench Press Form",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 22
+   },
+   {
+    "videoId": "mm32xSwVyRw",
+    "title": "Why I Keep My Elbows Tight When Benching",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 29
+   }
   ]
  },
  "Barbell_Incline_Bench_Press_-_Medium_Grip": {
@@ -70,6 +90,26 @@
     "start": 0,
     "match": "exact",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "A1qzbQxDhm0",
+    "title": "3-1-1-1 Tempo Incline Press",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 80
+   },
+   {
+    "videoId": "DWIRywufvvc",
+    "title": "One of the biggest mistakes I see people make on DB incline bench",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 37
    }
   ]
  },
@@ -96,6 +136,26 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "bI_Epalp0CE",
+    "title": "Neutral Grip Dumbbell Press",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 44
+   },
+   {
+    "videoId": "x7RcUWS7p58",
+    "title": "Perfect Bench Press Form",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 22
+   }
   ]
  },
  "Incline_Dumbbell_Press": {
@@ -103,7 +163,36 @@
   "title": "Incline Dumbbell Press",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "lNw8VXp9SRE",
+    "title": "Watch this Incline Dumbbell Press Form",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 30
+   },
+   {
+    "videoId": "DWIRywufvvc",
+    "title": "One of the biggest mistakes I see people make on DB incline bench",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 37
+   },
+   {
+    "videoId": "A1qzbQxDhm0",
+    "title": "3-1-1-1 Tempo Incline Press",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 80
+   }
+  ]
  },
  "Cable_Crossover": {
   "videoId": "aoP0s_MjN-g",
@@ -151,6 +240,26 @@
     "start": 0,
     "match": "close",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "uUDLriRT2ps",
+    "title": "High Cable Chest Fly Perfection",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 14
+   },
+   {
+    "videoId": "E9uXjK5_WlI",
+    "title": "One of the best cable exercises to get a juicy chest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 15
    }
   ]
  },
@@ -200,6 +309,26 @@
     "start": 0,
     "match": "exact",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "0zuQ0Q7m6io",
+    "title": "A tip for when you do pec deck🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 27
+   },
+   {
+    "videoId": "QNf55bp4C6g",
+    "title": "Get more out of the pec dec by doing this🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 29
    }
   ]
  },
@@ -278,7 +407,18 @@
   "title": "Flat Dumbbell Bench Press",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "bI_Epalp0CE",
+    "title": "Neutral Grip Dumbbell Press",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 44
+   }
+  ]
  },
  "Incline_Dumbbell_Bench_With_Palms_Facing_In": {
   "videoId": "5CECBjd7HLQ",
@@ -292,14 +432,72 @@
   "title": "Machine Chest Press",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "mMOAonLzGb0",
+    "title": "One Of My Favorite Chest Machines",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 38
+   },
+   {
+    "videoId": "hXFT1qSqBeY",
+    "title": "Why I do chest press with elbows tucked✔️",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 49
+   },
+   {
+    "videoId": "9pk3ClHXUjQ",
+    "title": "Perform Chest Press Like This To Keep Your Shoulders Healthy",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 17
+   }
+  ]
  },
  "Leverage_Chest_Press": {
   "videoId": "NwzUje3z0qY",
   "title": "Machine Chest Press",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "mMOAonLzGb0",
+    "title": "One Of My Favorite Chest Machines",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 38
+   },
+   {
+    "videoId": "hXFT1qSqBeY",
+    "title": "Why I do chest press with elbows tucked✔️",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 49
+   },
+   {
+    "videoId": "9pk3ClHXUjQ",
+    "title": "Perform Chest Press Like This To Keep Your Shoulders Healthy",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 17
+   }
+  ]
  },
  "Leverage_Incline_Chest_Press": {
   "videoId": "TrTSvn5-MTk",
@@ -576,6 +774,35 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "FkslY65PxEY",
+    "title": "How to safely perform a shoulder press",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 28
+   },
+   {
+    "videoId": "2IvubWJJayo",
+    "title": "Something to consider when doing shoulder presses",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 37
+   },
+   {
+    "videoId": "iBLSj-7e3Ck",
+    "title": "Your joints will love this shoulder press variation🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 26
+   }
   ]
  },
  "Machine_Shoulder_Military_Press": {
@@ -583,7 +810,27 @@
   "title": "Machine Shoulder Press",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "iBLSj-7e3Ck",
+    "title": "Your joints will love this shoulder press variation🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 26
+   },
+   {
+    "videoId": "FkslY65PxEY",
+    "title": "How to safely perform a shoulder press",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 28
+   }
+  ]
  },
  "Arnold_Dumbbell_Press": {
   "videoId": "X60-yTMOJfw",
@@ -776,6 +1023,26 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "rMieH6Qak4w",
+    "title": "100 reps of lateral raises later",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 77
+   },
+   {
+    "videoId": "GIdk5tGg1oI",
+    "title": "A Great Lateral Raise Variation🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 53
+   }
   ]
  },
  "Cable_Seated_Lateral_Raise": {
@@ -790,7 +1057,27 @@
   "title": "How to Seated Dumbbell Side Lateral Raise with Hunter Labrada | Exercise Guide",
   "channel": "Bodybuilding.com",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "GIdk5tGg1oI",
+    "title": "A Great Lateral Raise Variation🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 53
+   },
+   {
+    "videoId": "rMieH6Qak4w",
+    "title": "100 reps of lateral raises later",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 77
+   }
+  ]
  },
  "One-Arm_Incline_Lateral_Raise": {
   "videoId": "z3PRz2aVA10",
@@ -917,6 +1204,26 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "lcKg2KHQ4ok",
+    "title": "Try this exercise to grow your rear delts",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 18
+   },
+   {
+    "videoId": "XrVWCcwOkMA",
+    "title": "Do this exercise for big rear delts🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 15
+   }
   ]
  },
  "Cable_Rear_Delt_Fly": {
@@ -931,7 +1238,27 @@
   "title": "Seated Bent Over Rear Delt Raise - Shoulder Exercise - Bodybuilding.com",
   "channel": "Bodybuilding.com",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "XrVWCcwOkMA",
+    "title": "Do this exercise for big rear delts🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 15
+   },
+   {
+    "videoId": "lcKg2KHQ4ok",
+    "title": "Try this exercise to grow your rear delts",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 18
+   }
+  ]
  },
  "Band_Pull_Apart": {
   "videoId": "Xg58d9lDWME",
@@ -1057,6 +1384,35 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "V6A_fZoav-E",
+    "title": "Who Knew A 6x Mr Olympia Could Do Weighted Pull-ups🤷🏻‍♀️",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 27
+   },
+   {
+    "videoId": "cT2NaKqtU2g",
+    "title": "Weighted pull ups next?👀",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 60
+   },
+   {
+    "videoId": "sxkTESGh5jI",
+    "title": "Pull-ups always get to me🤷🏻‍♀️",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 87
+   }
   ]
  },
  "Chin-Up": {
@@ -1064,7 +1420,18 @@
   "title": "Underhand Pullup",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "_9vVHgTNcGY",
+    "title": "Supinated Pull Ups",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 25
+   }
+  ]
  },
  "Wide-Grip_Lat_Pulldown": {
   "videoId": "YCKPD4BSD2E",
@@ -1113,6 +1480,26 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "RZTgK873w2E",
+    "title": "A New Variation Of The Lat Pulldown",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 33
+   },
+   {
+    "videoId": "wX50SstntkE",
+    "title": "An underrated lat pulldown variation for massive gains🙌",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 22
+   }
   ]
  },
  "Close-Grip_Front_Lat_Pulldown": {
@@ -1120,14 +1507,45 @@
   "title": "Narrow Grip Pulldown",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "wX50SstntkE",
+    "title": "An underrated lat pulldown variation for massive gains🙌",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 22
+   },
+   {
+    "videoId": "xWEVxnvRONU",
+    "title": "Supinated Lat Pulldowns",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 51
+   }
+  ]
  },
  "Underhand_Cable_Pulldowns": {
   "videoId": "VprlTxpB1rk",
   "title": "Underhand Pulldown",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "xWEVxnvRONU",
+    "title": "Supinated Lat Pulldowns",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 51
+   }
+  ]
  },
  "Straight-Arm_Pulldown": {
   "videoId": "G9uNaXGTJ4w",
@@ -1285,6 +1703,17 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "d5-m8Bb5eIU",
+    "title": "Underhand Seated Cable Row",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 35
+   }
   ]
  },
  "One-Arm_Dumbbell_Row": {
@@ -1366,7 +1795,36 @@
   "title": "Hammer Low Row",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "8QYRdSVNxkg",
+    "title": "One of my favorite back exercises",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 57
+   },
+   {
+    "videoId": "jev-XYf8S0k",
+    "title": "Underrated back machine🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 39
+   },
+   {
+    "videoId": "xLZYZyKkTkc",
+    "title": "A great exercise to get a thicker back🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 40
+   }
+  ]
  },
  "Dumbbell_Incline_Row": {
   "videoId": "tZUYS7X50so",
@@ -1382,6 +1840,26 @@
     "start": 0,
     "match": "exact",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "jndI8Yd5Qfc",
+    "title": "Chest Supported Dumbbell Incline Row🙌",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 28
+   },
+   {
+    "videoId": "Hd3WlEMab2U",
+    "title": "Incline Bench Row🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 49
    }
   ]
  },
@@ -1488,7 +1966,27 @@
   "title": "Lying T-Bar Row - Back Exercise - Bodybuilding.com",
   "channel": "Bodybuilding.com",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "8y6LK1K1p8E",
+    "title": "Get a thick back with this exercise🙌",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 43
+   },
+   {
+    "videoId": "8QYRdSVNxkg",
+    "title": "One of my favorite back exercises",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 57
+   }
+  ]
  },
  "Seated_One-arm_Cable_Pulley_Rows": {
   "videoId": "_HuCbiiHGk0",
@@ -1527,6 +2025,17 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "W7RXoJjLu3I",
+    "title": "First time doing deadlifts in a while",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 58
+   }
   ]
  },
  "Hyperextensions_Back_Extensions": {
@@ -1543,6 +2052,17 @@
     "start": 0,
     "match": "exact",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "yauscFmQnoU",
+    "title": "A great exercise for crazy glute gains",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 21
    }
   ]
  },
@@ -1572,7 +2092,18 @@
   "title": "Deficit Deadlift",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "76HPha5pDn8",
+    "title": "Deficit Snatch Grip Deadlift",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 43
+   }
+  ]
  },
  "Seated_Good_Mornings": {
   "videoId": "XKXmApXuVUw",
@@ -1607,7 +2138,18 @@
   "title": "Alternating Dumbbell Curl",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "2XZN8wkg8cM",
+    "title": "The Best Way To Perform Standing Dumbbell Curl",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 26
+   }
+  ]
  },
  "Hammer_Curls": {
   "videoId": "XOEL4MgekYE",
@@ -1621,7 +2163,27 @@
   "title": "Incline Dumbbell Curl",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "zOTRZFxgvvw",
+    "title": "Deep Stretch Incline Bicep Curl",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 34
+   },
+   {
+    "videoId": "uUNajfNQtnY",
+    "title": "Incline Dumbbell Curls🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 57
+   }
+  ]
  },
  "Preacher_Curl": {
   "videoId": "sxA__DoLsgo",
@@ -1645,6 +2207,17 @@
     "start": 0,
     "match": "close",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "DchJOIzlIOY",
+    "title": "Preacher Curls🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 21
    }
   ]
  },
@@ -1670,6 +2243,17 @@
     "start": 0,
     "match": "close",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "vB6H-xj49jE",
+    "title": "My Favorite Bicep Exercise",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 35
    }
   ]
  },
@@ -1759,6 +2343,17 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "2XZN8wkg8cM",
+    "title": "The Best Way To Perform Standing Dumbbell Curl",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 26
+   }
   ]
  },
  "One_Arm_Dumbbell_Preacher_Curl": {
@@ -1780,7 +2375,18 @@
   "title": "Machine Preacher Curl",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "DchJOIzlIOY",
+    "title": "Preacher Curls🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 21
+   }
+  ]
  },
  "Cable_Preacher_Curl": {
   "videoId": "XT9aQyy5Vmg",
@@ -1829,14 +2435,54 @@
   "title": "Lying Rope Cable Curl",
   "channel": "OPEX Fitness",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "WHou15g-U9k",
+    "title": "Lying bicep curls🙌",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 47
+   }
+  ]
  },
  "Triceps_Pushdown_-_Rope_Attachment": {
   "videoId": "-xa-6cQaZKY",
   "title": "Rope Pushdown",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "leazgWMaSo8",
+    "title": "Perfect Tricep Pushdown Form",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 28
+   },
+   {
+    "videoId": "WlMDeXx2StA",
+    "title": "The most underrated tricep pushdown variation",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 34
+   },
+   {
+    "videoId": "PZE8kxSTgOo",
+    "title": "Underrated cable tricep exercise💪",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 26
+   }
+  ]
  },
  "Triceps_Pushdown": {
   "videoId": "VpoMbQ-bpHI",
@@ -1877,6 +2523,26 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "leazgWMaSo8",
+    "title": "Perfect Tricep Pushdown Form",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 28
+   },
+   {
+    "videoId": "WlMDeXx2StA",
+    "title": "The most underrated tricep pushdown variation",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 34
+   }
   ]
  },
  "Close-Grip_Barbell_Bench_Press": {
@@ -1916,6 +2582,26 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "3i6nQpixSTQ",
+    "title": "My Go-to Tricep Exercise",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 33
+   },
+   {
+    "videoId": "XoZWtfbVmbM",
+    "title": "One Of My Favorite Tricep Exercises Of All Time",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 27
+   }
   ]
  },
  "Triceps_Overhead_Extension_with_Rope": {
@@ -1941,6 +2627,35 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "VDSx0BWXuSE",
+    "title": "Overhead Tricep Extension🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 34
+   },
+   {
+    "videoId": "30n3mHSxavE",
+    "title": "Try this tricep extension variation on your next workout",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 31
+   },
+   {
+    "videoId": "PLtZ1qWP8_o",
+    "title": "Get Massive Triceps With This Exercise🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 27
+   }
   ]
  },
  "Standing_Dumbbell_Triceps_Extension": {
@@ -1957,6 +2672,26 @@
     "start": 0,
     "match": "close",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "VDSx0BWXuSE",
+    "title": "Overhead Tricep Extension🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 34
+   },
+   {
+    "videoId": "XoZWtfbVmbM",
+    "title": "One Of My Favorite Tricep Exercises Of All Time",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 27
    }
   ]
  },
@@ -2038,7 +2773,27 @@
   "title": "How to do a Seated Single-Arm Dumbbell Tricep Extension",
   "channel": "National Academy of Sports Medicine (NASM)",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "XoZWtfbVmbM",
+    "title": "One Of My Favorite Tricep Exercises Of All Time",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 27
+   },
+   {
+    "videoId": "30n3mHSxavE",
+    "title": "Try this tricep extension variation on your next workout",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 31
+   }
+  ]
  },
  "Machine_Triceps_Extension": {
   "videoId": "Bx8ga1BLHLE",
@@ -2106,6 +2861,17 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "3i6nQpixSTQ",
+    "title": "My Go-to Tricep Exercise",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 33
+   }
   ]
  },
  "Tate_Press": {
@@ -2120,7 +2886,18 @@
   "title": "Barbell Standing Wrist Curl",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "fFriV_HbuiU",
+    "title": "One of the best exercises for your forearms",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 41
+   }
+  ]
  },
  "Reverse_Barbell_Curl": {
   "videoId": "TUX58GM5fRQ",
@@ -2134,7 +2911,18 @@
   "title": "Dumbbell Bench Wrist Curl",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "fFriV_HbuiU",
+    "title": "One of the best exercises for your forearms",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 41
+   }
+  ]
  },
  "Cable_Wrist_Curl": {
   "videoId": "WVAaKJvToe0",
@@ -2272,7 +3060,27 @@
   "title": "How To Do Decline Sit Ups",
   "channel": "PureGym",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "xJ20TQg_FpI",
+    "title": "Build thick abs with this exercise",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 20
+   },
+   {
+    "videoId": "zzcYHSx_Fqg",
+    "title": "One of the best exercises for your abs",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 17
+   }
+  ]
  },
  "Cable_Reverse_Crunch": {
   "videoId": "OUznlJnlgP0",
@@ -2335,7 +3143,27 @@
   "title": "Supine Leg Raises",
   "channel": "Functional Bodybuilding",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "zzcYHSx_Fqg",
+    "title": "One of the best exercises for your abs",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 17
+   },
+   {
+    "videoId": "xJ20TQg_FpI",
+    "title": "Build thick abs with this exercise",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 20
+   }
+  ]
  },
  "Reverse_Crunch": {
   "videoId": "lmSP-c1X_iY",
@@ -2488,6 +3316,17 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "Few-DMl3Wjs",
+    "title": "Hip thrusts aren't just for the girls💪",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 21
+   }
   ]
  },
  "Barbell_Glute_Bridge": {
@@ -2615,6 +3454,35 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "EzEJ8VlEo4M",
+    "title": "The Secret To Better Squats👀",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 35
+   },
+   {
+    "videoId": "9kORCcy6fXo",
+    "title": "Don't forget your squats🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 23
+   },
+   {
+    "videoId": "SF26-AN1Low",
+    "title": "Squat with safeties✔️ @sam_sulek",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 19
+   }
   ]
  },
  "Front_Barbell_Squat": {
@@ -2631,6 +3499,26 @@
     "start": 0,
     "match": "exact",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "ZraAE4aQiO0",
+    "title": "Olympia Level Front Squat Form",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 34
+   },
+   {
+    "videoId": "V1dUkK-oFI8",
+    "title": "First time doing front squats in a while",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 50
    }
   ]
  },
@@ -2681,6 +3569,17 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "1vLp-FoyCmI",
+    "title": "A great way to get big juicy quads🫡",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 43
+   }
   ]
  },
  "Hack_Squat": {
@@ -2697,6 +3596,17 @@
     "start": 0,
     "match": "close",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "8D4LRLLcqr0",
+    "title": "Tip for Getting Juicy Big Quads",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 27
    }
   ]
  },
@@ -2746,6 +3656,17 @@
     "start": 0,
     "match": "exact",
     "vertical": true
+   }
+  ],
+  "cbum": [
+   {
+    "videoId": "BAdlxfn7NQM",
+    "title": "One of the best ways to exhaust your quads🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 44
    }
   ]
  },
@@ -2953,6 +3874,17 @@
     "match": "exact",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "ATmJEv6ZU_o",
+    "title": "One of the best exercises to get massive hamstrings",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 40
+   }
   ]
  },
  "Lying_Leg_Curls": {
@@ -2970,6 +3902,35 @@
     "match": "close",
     "vertical": true
    }
+  ],
+  "cbum": [
+   {
+    "videoId": "m2oryXDKtd4",
+    "title": "A Secret To Building Massive Hamstrings",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 19
+   },
+   {
+    "videoId": "IOskBwIxF04",
+    "title": "The 6 time Mr Olympia hamstring curl trick",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 44
+   },
+   {
+    "videoId": "aSTxxhBCglU",
+    "title": "My Secret Hamstring Curl Tip @JesseJamesWest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 44
+   }
   ]
  },
  "Seated_Leg_Curl": {
@@ -2977,21 +3938,63 @@
   "title": "Seated Leg Curl",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "v3Okv9qKt8E",
+    "title": "An Underrated Leg Curl Variation",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 26
+   },
+   {
+    "videoId": "IOskBwIxF04",
+    "title": "The 6 time Mr Olympia hamstring curl trick",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 44
+   }
+  ]
  },
  "Stiff-Legged_Dumbbell_Deadlift": {
   "videoId": "cYKYGwcg0U8",
   "title": "Dumbbell Stiff Legged Deadlift",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "ATmJEv6ZU_o",
+    "title": "One of the best exercises to get massive hamstrings",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 40
+   }
+  ]
  },
  "Glute_Ham_Raise": {
   "videoId": "SBGYSfoqyfU",
   "title": "Glute Ham Raise",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "3gtO8XRC8Yo",
+    "title": "Glute Ham Raise🤝",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 31
+   }
+  ]
  },
  "Smith_Machine_Stiff-Legged_Deadlift": {
   "videoId": "CN_7cz3P-1U",
@@ -3087,48 +4090,247 @@
   "title": "Standing Calf Raises - Calves Exercise - Bodybuilding.com",
   "channel": "Bodybuilding.com",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "XH8VdOQ_EbM",
+    "title": "Do your calf raises😂 @JesseJamesWest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 38
+   },
+   {
+    "videoId": "kRjJ7LsiNmU",
+    "title": "Cbum standing calf raises ",
+    "channel": "Matteo Cassiano",
+    "start": 0,
+    "match": "exact",
+    "duration": 46
+   },
+   {
+    "videoId": "OndTTFbM-3s",
+    "title": "The secret to big calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 47
+   }
+  ]
  },
  "Seated_Calf_Raise": {
   "videoId": "3ZRe_QpvRPg",
   "title": "How To Do A Seated Calf Raise",
   "channel": "PureGym",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "zXKzyoYTF3o",
+    "title": "Never skip calves",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 24
+   },
+   {
+    "videoId": "3r-KGyCgJSQ",
+    "title": "Should every session start with calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "exact",
+    "vertical": true,
+    "duration": 26
+   },
+   {
+    "videoId": "OndTTFbM-3s",
+    "title": "The secret to big calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 47
+   }
+  ]
  },
  "Calf_Press_On_The_Leg_Press_Machine": {
   "videoId": "KxEYX_cuesM",
   "title": "Leg Press Calves",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "OndTTFbM-3s",
+    "title": "The secret to big calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 47
+   },
+   {
+    "videoId": "XH8VdOQ_EbM",
+    "title": "Do your calf raises😂 @JesseJamesWest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 38
+   }
+  ]
  },
  "Standing_Dumbbell_Calf_Raise": {
   "videoId": "wxwY7GXxL4k",
   "title": "Standing Dumbbell Calf Raises - Calf Exercise - Bodybuilding.com",
   "channel": "Bodybuilding.com",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "XH8VdOQ_EbM",
+    "title": "Do your calf raises😂 @JesseJamesWest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 38
+   },
+   {
+    "videoId": "OndTTFbM-3s",
+    "title": "The secret to big calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 47
+   }
+  ]
  },
  "Standing_Barbell_Calf_Raise": {
   "videoId": "LnWEIjIls-M",
   "title": "Standing Calf Raise",
   "channel": "OPEX Fitness",
   "start": 0,
-  "match": "close"
+  "match": "close",
+  "cbum": [
+   {
+    "videoId": "XH8VdOQ_EbM",
+    "title": "Do your calf raises😂 @JesseJamesWest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 38
+   },
+   {
+    "videoId": "kRjJ7LsiNmU",
+    "title": "Cbum standing calf raises ",
+    "channel": "Matteo Cassiano",
+    "start": 0,
+    "match": "close",
+    "duration": 46
+   }
+  ]
  },
  "Barbell_Seated_Calf_Raise": {
   "videoId": "PMYBu2wyczo",
   "title": "Seated Barbell Calf Raises - OPEX Exercise Library",
   "channel": "OPEX Fitness",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "zXKzyoYTF3o",
+    "title": "Never skip calves",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 24
+   },
+   {
+    "videoId": "3r-KGyCgJSQ",
+    "title": "Should every session start with calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 26
+   }
+  ]
  },
  "Smith_Machine_Calf_Raise": {
   "videoId": "hh5516HCu4k",
   "title": "Smith Machine Calves",
   "channel": "Renaissance Periodization",
   "start": 0,
-  "match": "exact"
+  "match": "exact",
+  "cbum": [
+   {
+    "videoId": "XH8VdOQ_EbM",
+    "title": "Do your calf raises😂 @JesseJamesWest",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 38
+   },
+   {
+    "videoId": "kRjJ7LsiNmU",
+    "title": "Cbum standing calf raises ",
+    "channel": "Matteo Cassiano",
+    "start": 0,
+    "match": "close",
+    "duration": 46
+   }
+  ]
+ },
+ "Calf_Press": {
+  "cbum": [
+   {
+    "videoId": "zXKzyoYTF3o",
+    "title": "Never skip calves",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 24
+   },
+   {
+    "videoId": "OndTTFbM-3s",
+    "title": "The secret to big calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 47
+   }
+  ]
+ },
+ "Dumbbell_Seated_One-Leg_Calf_Raise": {
+  "cbum": [
+   {
+    "videoId": "zXKzyoYTF3o",
+    "title": "Never skip calves",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 24
+   },
+   {
+    "videoId": "3r-KGyCgJSQ",
+    "title": "Should every session start with calves?",
+    "channel": "Chris Bumstead",
+    "start": 0,
+    "match": "close",
+    "vertical": true,
+    "duration": 26
+   }
+  ]
  }
 }

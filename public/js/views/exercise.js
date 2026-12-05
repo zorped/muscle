@@ -1,6 +1,6 @@
 // Exercise detail: media (demo video / start-end photos), prescription, cues, muscles map, steps.
 import { h, icon, exImg } from '../ui.js';
-import { db, EQUIPMENT_LABEL, muscleName, videoFor, shortsFor, alternativesFor, hasVideo } from '../data.js';
+import { db, EQUIPMENT_LABEL, muscleName, videoFor, shortsFor, cbumFor, alternativesFor, hasVideo } from '../data.js';
 import { setMap, addExercise, miniMap, getAddTarget, app, go, exMeta } from '../shared.js';
 
 const LEVEL = { beginner: 'Beginner', intermediate: 'Intermediate', expert: 'Advanced' };
@@ -132,6 +132,7 @@ function videoPane(e, vids, { fail, changed }) {
  *  { key, label(e), icon, available(e), render(e, ctx) -> { el, video?(), stop() } }. */
 const MODES = [
   { key: 'demo', label: () => 'Demo', icon: 'video', available: (e) => !!videoFor(e.id), render: (e, ctx) => videoPane(e, [videoFor(e.id)], ctx) },
+  { key: 'cbum', label: () => 'CBUM', icon: 'video', available: (e) => cbumFor(e.id).length > 0, render: (e, ctx) => videoPane(e, cbumFor(e.id), ctx) },
   {
     key: 'shorts',
     label: (e) => {

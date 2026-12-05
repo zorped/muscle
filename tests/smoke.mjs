@@ -499,6 +499,21 @@ try {
     await page.locator('.worked .atlas-link').tap();
     await page.waitForFunction(() => location.hash.startsWith('#/atlas/x/') && !!window.__atlas3d, null, { timeout: 20000 });
     ok(/Incline Bench/i.test(await page.textContent('.atlas-ex-card h2')) && (await page.locator('.atlas-ex-legend .atlas-ex-row').count()) === 3, 'Exercise 3D view highlights Biases, Primary & Secondary muscles');
+
+    // Split calves in 3D Atlas: Gastroc medial, Gastroc lateral, and deep Soleus individually selectable
+    await page.goto(`${BASE}/#/atlas/calves/gastrocnemius-medial`);
+    await page.waitForFunction(() => !!window.__atlas3d, null, { timeout: 20000 });
+    ok((await page.textContent('.atlas-card h2')).trim() === 'Gastroc (medial head)', '3D Atlas selects Gastroc (medial head) individually');
+    await page.locator('.atlas-parts button', { hasText: 'Gastroc (lateral head)' }).tap();
+    ok((await page.textContent('.atlas-card h2')).trim() === 'Gastroc (lateral head)', '3D Atlas switches to Gastroc (lateral head) individually');
+    await page.locator('.atlas-parts button', { hasText: 'Soleus' }).tap();
+    ok((await page.textContent('.atlas-card h2')).trim() === 'Soleus' && (await page.evaluate(() => window.__atlas3d.state.layer)) === 'deep', '3D Atlas selects Soleus and auto-switches to Deep layer');
+
+    // CBUM video tab appears on calf exercises (Standing & Seated Calf Raise)
+    await page.goto(`${BASE}/#/x/Seated_Calf_Raise`);
+    await page.waitForSelector('.media-modes [data-mode="cbum"]');
+    await page.locator('.media-modes [data-mode="cbum"]').tap();
+    ok((await page.getAttribute('.media-block', 'data-mode')) === 'cbum' && /Chris Bumstead/i.test(await page.textContent('.video-attr')), 'Seated Calf Raise has CBUM video tab with Chris Bumstead clip');
   }
 
   // 11. nothing overflows horizontally at 360px

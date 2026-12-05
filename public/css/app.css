@@ -201,14 +201,15 @@ body[data-route="home"] .map-pane { display: block; }
 .bm--interactive .bm-m { cursor: pointer; outline: none; }
 .bm--interactive .bm-vis { pointer-events: visiblePainted; }
 .bm--static { pointer-events: none; }
-.bm-m.is-hover .bm-vis { fill: var(--bm-hover); }
+.bm-m.is-hover .bm-vis { fill: color-mix(in oklab, var(--bm-muscle) 65%, var(--bm-hover)); }
+.bm-m.is-hover:not(:has(.is-hover-part)) .bm-vis { fill: var(--bm-hover); }
 .bm-p.is-sec .bm-vis { fill: var(--hl-sec); }
 .bm-p.is-mid .bm-vis { fill: var(--hl-mid); }
 .bm-p.is-pri .bm-vis { fill: var(--hl-pri); }
 .bm-p.is-pri { filter: drop-shadow(0 0 5px var(--hl-glow)); }
 .bm-p.is-pri .bm-shade { opacity: .55; }
 .bm-m.is-hover .bm-p.is-pri .bm-vis, .bm-m.is-hover .bm-p.is-mid .bm-vis { fill: var(--accent-2); }
-.bm-m.is-hover .bm-p.is-hover-part .bm-vis { fill: color-mix(in oklab, var(--bm-hover) 55%, var(--hl-pri)); }
+.bm-m.is-hover .bm-p.is-hover-part .bm-vis { fill: color-mix(in oklab, var(--bm-hover) 32%, var(--hl-pri)); }
 .bm-m.is-hover .bm-p.is-pri.is-hover-part .bm-vis { fill: var(--hl-pri); }
 .bm-p.is-pri .bm-vis, .bm-p.is-mid .bm-vis, .bm-p.is-sec .bm-vis { stroke: color-mix(in oklab, var(--hl-pri) 55%, #000); }
 .bm-m:focus-visible .bm-vis { stroke: var(--focus); stroke-width: 5; paint-order: stroke; }
@@ -402,7 +403,7 @@ img.is-broken { visibility: hidden; }
 .media-video.is-vertical .media-ctl { justify-content: center; }
 .is-vertical .video-poster-img { transform: none; }
 .video-poster-img.is-mismatch { object-fit: contain; transform: none; background: #000; }
-.media-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; min-height: 0; }
+.media-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px; margin-bottom: 8px; min-height: 0; }
 .media-bar:has(.media-modes), .media-bar:has(.vid-nav) { min-height: 46px; }
 .media-bar .media-modes { margin-bottom: 0; }
 .media-bar-extra { margin-left: auto; }
