@@ -274,7 +274,7 @@ export function renderExercise(root, id) {
     h('section.worked',
       h('div.sec-head-row',
         h('h2.sec-title', 'Muscles worked'),
-        e.primary[0] ? h('a.chip.chip-sm.atlas-link', { href: `#/atlas/${e.primary[0]}${emph[0] && db.partById.get(emph[0])?.muscle === e.primary[0] ? `/${emph[0]}` : ''}` }, icon('cube'), '3D') : null),
+        e.primary[0] ? h('a.chip.chip-sm.atlas-link', { href: `#/atlas/x/${encodeURIComponent(e.id)}` }, icon('cube'), '3D') : null),
       h('div.worked-body',
         miniMap(mapState, 'worked-map'),
         h('div.worked-txt',

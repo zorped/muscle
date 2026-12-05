@@ -46,7 +46,12 @@ separately by the data side of the project.
 
 ## Interactive 3D Muscle Atlas — `public/atlas/`
 
-3D muscular and skeletal meshes (`public/atlas/atlas.bin`, `public/atlas/atlas.json`) are decimated
+3D muscular and skeletal meshes (`public/atlas/atlas.glb`, `public/atlas/atlas.json`) are decimated
 and repackaged from **Z-Anatomy** (https://www.z-anatomy.com/), licensed under **CC BY-SA 4.0**,
 derived from **BodyParts3D**, © The Database Center for Life Science (DBCLS).
-Build script: `lab-src/atlas/build_atlas.py`.
+Build script: `lab-src/atlas/build_glb.py`.
+
+## 3D Renderer — `public/js/vendor/three-bundle.js`
+
+Bundles a minimal subset of **Three.js** r187 (`three`, `OrbitControls`, `GLTFLoader`, `RoomEnvironment`),
+https://threejs.org/, licensed under the **MIT License** (see `public/js/vendor/THREE_LICENSE`).

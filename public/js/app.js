@@ -100,7 +100,10 @@ function titleFor(name, parts) {
   if (name === 'routine') return `${store.getRoutine(parts[1])?.name || 'Routine'} · Muscle`;
   if (name === 'routines') return 'Routines · Muscle';
   if (name === 'import') return 'Import routine · Muscle';
-  if (name === 'atlas') return `${parts[1] && db.names[parts[1]] ? `${db.names[parts[1]]} · ` : ''}3D Atlas · Muscle`;
+  if (name === 'atlas') {
+    if (parts[1] === 'x' && parts[2]) return `${db.exById.get(parts[2])?.name || 'Exercise'} · 3D Atlas · Muscle`;
+    return `${parts[1] && db.names[parts[1]] ? `${db.names[parts[1]]} · ` : ''}3D Atlas · Muscle`;
+  }
   if (name === 'search') return 'Search · Muscle';
   return 'Muscle — body map & routines';
 }

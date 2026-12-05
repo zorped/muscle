@@ -1,6 +1,6 @@
-# Large source / vendor / experimental lab assets
+# Large source / vendor / experimental lab assets (root /vendor/ only — keep public/js/vendor/!)
 lab-src/
-vendor/
+/vendor/
 public/lab/
 
 # Personal runtime state & logs (root /data/ only — keep public/data/!)

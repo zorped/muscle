@@ -1,6 +1,6 @@
 // Offline-first PWA service worker for Muscle (subpath-safe for GitHub Pages).
-const SHELL_CACHE = 'muscle-shell-v4';
-const MEDIA_CACHE = 'muscle-media-v4';
+const SHELL_CACHE = 'muscle-shell-v5';
+const MEDIA_CACHE = 'muscle-media-v5';
 
 const SHELL_FILES = [
   './',
@@ -12,6 +12,7 @@ const SHELL_FILES = [
   'img/icon-192.png',
   'js/app.js',
   'js/atlas3d.js',
+  'js/vendor/three-bundle.js',
   'js/body-data.js',
   'js/bodymap.js',
   'js/data.js',
@@ -53,8 +54,8 @@ self.addEventListener('fetch', (e) => {
   // Never intercept the routines API or lab prototypes.
   if (url.pathname.includes('/api/')) return;
 
-  // Immutable exercise photos, icons & 3D atlas binary: cache-first, populate cache as user browses.
-  if (/\.(webp|png|jpg|jpeg|svg|ico|woff2?|bin)$/i.test(url.pathname)) {
+  // Immutable exercise photos, icons & 3D atlas GLB: cache-first, populate cache as user browses.
+  if (/\.(webp|png|jpg|jpeg|svg|ico|woff2?|glb)$/i.test(url.pathname)) {
     e.respondWith((async () => {
       const cache = await caches.open(MEDIA_CACHE);
       const hit = await cache.match(req);

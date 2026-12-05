@@ -467,21 +467,43 @@ try {
     ok(afterImp === beforeImp + 1, 'shared routine URL imports cleanly into local routines');
     await sctx.close();
 
-    // 10f. 3D Muscle Atlas: loads Z-Anatomy bundle, switches layers, deep-links to a muscle part, peels & restores
+    // 10f. 3D Muscle Atlas (Three.js + GLB): deep links, Split/Deep/Skeleton layers, single & full peel,
+    // muscle browser search, Exercise 3D highlighting, and no dangling Opposing label on obliques.
     await page.goto(`${BASE}/#/atlas/chest/upper-chest`);
-    await page.waitForFunction(() => !!window.__atlas3d, null, { timeout: 15000 });
+    await page.waitForFunction(() => !!window.__atlas3d, null, { timeout: 20000 });
     ok((await page.textContent('.atlas-card h2')).trim() === 'Upper chest', '3D Atlas deep link selects Upper chest');
+    await page.locator('[data-layer="split"]').tap();
+    ok((await page.evaluate(() => window.__atlas3d.state.layer)) === 'split' && await page.locator('.atlas-split-badge').isVisible(), '3D Atlas switches to Split layer with label');
     await page.locator('[data-layer="deep"]').tap();
     ok((await page.evaluate(() => window.__atlas3d.state.layer)) === 'deep', '3D Atlas switches to Deep layer');
-    await page.locator('.atlas-actions button', { hasText: 'Peel' }).tap();
-    ok((await page.evaluate(() => window.__atlas3d.state.peeled.size)) === 1 && await page.locator('.atlas-restore').isVisible(), '3D Atlas peels selected muscle and shows Restore button');
+    await page.locator('.atlas-peel-one').tap();
+    ok((await page.evaluate(() => window.__atlas3d.state.peeled.size)) === 1 && await page.locator('.atlas-restore').isVisible(), '3D Atlas peels 1 side and shows Restore button');
+    await page.locator('.atlas-actions button', { hasText: /^Peel$/ }).tap();
+    ok((await page.evaluate(() => window.__atlas3d.state.peeled.size)) === 1, '3D Atlas peels both sides cleanly');
     await page.locator('.atlas-restore').tap();
     ok((await page.evaluate(() => window.__atlas3d.state.peeled.size)) === 0 && await page.locator('.atlas-restore').isHidden(), '3D Atlas restores peeled muscles cleanly');
+
+    // Muscle browser search finds deep muscles (e.g., Serratus anterior)
+    await page.locator('.atlas-search-input').fill('serratus');
+    await page.locator('.atlas-item[data-key="serratus"]').tap();
+    ok((await page.textContent('.atlas-card h2')).trim() === 'Serratus anterior', '3D Atlas muscle browser searches and selects deep Serratus anterior');
+
+    // Obliques card has no empty Opposing row
+    await page.goto(`${BASE}/#/atlas/obliques`);
+    await page.waitForFunction(() => !!window.__atlas3d, null, { timeout: 20000 });
+    ok((await page.locator('.atlas-bio .bio-opp').count()) === 0, '3D Atlas obliques card omits empty Opposing row');
+
+    // Exercise 3D highlighting from an exercise page
+    await page.goto(`${BASE}/#/x/Barbell_Incline_Bench_Press_-_Medium_Grip`);
+    await page.waitForSelector('.worked .atlas-link');
+    await page.locator('.worked .atlas-link').tap();
+    await page.waitForFunction(() => location.hash.startsWith('#/atlas/x/') && !!window.__atlas3d, null, { timeout: 20000 });
+    ok(/Incline Bench/i.test(await page.textContent('.atlas-ex-card h2')) && (await page.locator('.atlas-ex-legend .atlas-ex-row').count()) === 3, 'Exercise 3D view highlights Biases, Primary & Secondary muscles');
   }
 
   // 11. nothing overflows horizontally at 360px
   await page.setViewportSize({ width: 360, height: 740 });
-  const routes = ['#/', '#/atlas', '#/m/side-delts', '#/m/abductors', '#/m/chest/lower-chest', '#/m/quads/vastus-lateralis', `#/x/${encodeURIComponent(exId)}`, '#/search?q=curl', '#/routines', `#/routines/${routine.id}`];
+  const routes = ['#/', '#/atlas', '#/atlas/x/Barbell_Incline_Bench_Press_-_Medium_Grip', '#/m/side-delts', '#/m/abductors', '#/m/chest/lower-chest', '#/m/quads/vastus-lateralis', `#/x/${encodeURIComponent(exId)}`, '#/search?q=curl', '#/routines', `#/routines/${routine.id}`];
   const over = [];
   for (const r of routes) {
     await page.goto(`${BASE}/${r}`);
