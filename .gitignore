@@ -3,8 +3,8 @@ lab-src/
 vendor/
 public/lab/
 
-# Personal runtime state & logs
-data/
+# Personal runtime state & logs (root /data/ only — keep public/data/!)
+/data/
 
 # Test dependencies & generated screenshots
 tests/node_modules/
